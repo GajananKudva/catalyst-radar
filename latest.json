@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-04T09:25:41+05:30",
+  "job": "intraday",
+  "market_state": "open",
+  "session_date": "2026-12-04",
+  "thresholds_as_of": "2026-12-03",
+  "universe_size": 2601,
+  "scanned_ok": 2318,
+  "coverage_pct": 89.1,
+  "counts": {
+    "high": 31,
+    "low": 18,
+    "high_volume_confirmed": 19,
+    "low_volume_confirmed": 9
+  },
+  "hits_file": "hits/2026-12-04.csv",
+  "note": "Intraday snapshot (5% of session elapsed)",
+  "nifty_ltp": 25632.400390625
+}
