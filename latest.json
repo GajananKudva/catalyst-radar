@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-12T11:55:49+05:30",
+  "job": "nightly",
+  "market_state": "closed",
+  "session_date": "2026-12-11",
+  "thresholds_as_of": "2026-12-11",
+  "universe_size": 2615,
+  "scanned_ok": 2605,
+  "coverage_pct": 99.6,
+  "counts": {
+    "high": 63,
+    "low": 103,
+    "high_volume_confirmed": 27,
+    "low_volume_confirmed": 23
+  },
+  "hits_file": "hits/2026-12-11.csv",
+  "note": "End-of-day confirmed list"
+}
