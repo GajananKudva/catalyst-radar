@@ -1,0 +1,15 @@
+{
+  "built_at": "2027-01-02T02:11:42+05:30",
+  "final": true,
+  "thresholds_as_of": "2026-12-31",
+  "nifty_prev_close": 25309.900390625,
+  "nifty_close_ref": 25670.0,
+  "universe_size": 2633,
+  "thresholds_count": 2632,
+  "yahoo_ok": 2607,
+  "yahoo_missing": 0,
+  "sources": {
+    "yfinance": 2568,
+    "nse_report": 64
+  }
+}
